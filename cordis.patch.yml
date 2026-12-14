@@ -1,0 +1,7 @@
+# dsh-segment-stats bundle patch: one host row over the web profile.
+# Installed via `dsh plugin --profile <name> add <path>`, the profile resolves
+# this package from its node_modules and mounts the host half; the `dsh.client`
+# declaration registers the browser half as the Settings page "会话段统计".
+- insert:
+    - id: segment-stats
+      name: dsh-segment-stats

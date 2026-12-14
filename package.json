@@ -1,0 +1,54 @@
+{
+  "name": "dsh-segment-stats",
+  "version": "0.1.0",
+  "description": "DSH 会话段统计插件：按「总输入骤降 / 空闲超时」推断会话段，统计段数、段首占比、均段长、缓存命中率与每亿 token 费用，并提供最近 7 日趋势。只读会话日志，不写回任何数据。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "external": []
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "token-usage",
+    "cache-hit-rate",
+    "cost",
+    "analytics"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "hou.lin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghanthony/dsh-segment-stats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ghanthony/dsh-segment-stats/issues"
+  },
+  "homepage": "https://github.com/ghanthony/dsh-segment-stats#readme"
+}
